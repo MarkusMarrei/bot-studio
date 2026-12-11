@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use Bot Studio IDE or reference its architecture, please cite both the technical report and the software repository."
+title: "Bot Studio IDE: Visual Telegram Bot Builder & Deterministic aiogram 3.x Compiler"
+version: "0.5.0-beta"
+date-released: "2026-12-11"
+license: Apache-2.0
+repository-code: "https://github.com/MarkusMarrei/bot-studio"
+authors:
+  - family-names: "Marrei"
+    given-names: "Markus"
+    email: "markus.marrei@gmail.com"
+    orcid: "https://orcid.org/0009-0008-8098-2652"
+preferred-citation:
+  type: report
+  title: "Bot Studio IDE: A Deterministic Ahead-of-Time Compiler and Offline Visual Architecture for Asynchronous Telegram Bots (aiogram 3.x) with Hardware-Adaptive Local AI"
+  authors:
+    - family-names: "Marrei"
+      given-names: "Markus"
+      orcid: "https://orcid.org/0009-0008-8098-2652"
+  year: 2026
+  month: 12
+  institution:
+    name: "Zenodo"
+  doi: "10.5281/zenodo.25076006"
+  url: "https://doi.org/10.5281/zenodo.25076006"

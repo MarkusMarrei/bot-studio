@@ -15,6 +15,8 @@
   <a href="https://docs.aiogram.dev/"><img src="https://img.shields.io/badge/Framework-aiogram_3.x-red.svg" alt="aiogram 3.x Framework" /></a>
   <a href="https://react.dev/"><img src="https://img.shields.io/badge/Frontend-React_19%20%7C%20Vite-61dafb.svg" alt="React 19 and Vite" /></a>
   <a href="#"><img src="https://img.shields.io/badge/i18n-9_Languages-orange.svg" alt="Internationalization 9 Languages" /></a>
+  <a href="https://doi.org/10.5281/zenodo.25076006"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25076006.svg" alt="Zenodo DOI" /></a>
+  <a href="https://orcid.org/0009-0008-8098-2652"><img src="https://img.shields.io/badge/ORCID-0009--0008--8098--2652-A6CE39.svg" alt="ORCID" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-lightgrey.svg" alt="Apache 2.0 License" /></a>
 </p>
 
@@ -176,9 +178,42 @@ To make this project easily discoverable by developers and teams searching on Gi
 
 - **Markus Marrei (Маркус Маррей)** — *Project Author, Lead Architect & Maintainer*
   - GitHub: [@MarkusMarrei](https://github.com/MarkusMarrei)
+  - ORCID: [0009-0008-8098-2652](https://orcid.org/0009-0008-8098-2652)
   - Email: [markus.marrei@gmail.com](mailto:markus.marrei@gmail.com)
 
 Contributions, feature requests, and issue reports are warmly welcomed! Please feel free to open an issue or pull request.
+
+---
+
+## 📚 Technical Report & Citation
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25076006.svg)](https://doi.org/10.5281/zenodo.25076006)
+
+A peer-accessible, bilingual (**English + Russian**, 19-page) technical report documenting the system architecture, engineering trade-offs, and compilation mechanics of Bot Studio IDE is archived on **Zenodo**:
+
+- **Title:** *Bot Studio IDE: A Deterministic Ahead-of-Time Compiler and Offline Visual Architecture for Asynchronous Telegram Bots (aiogram 3.x) with Hardware-Adaptive Local AI*
+- **Author:** Markus Marrei ([ORCID: 0009-0008-8098-2652](https://orcid.org/0009-0008-8098-2652))
+- **Publication Date:** December 2026 (`Version 1.0.0`)
+- **Zenodo Record:** [https://zenodo.org/records/25076006](https://zenodo.org/records/25076006)
+- **Version DOI:** [https://doi.org/10.5281/zenodo.25076006](https://doi.org/10.5281/zenodo.25076006) · **Concept DOI (All Versions):** [https://doi.org/10.5281/zenodo.25076005](https://doi.org/10.5281/zenodo.25076005)
+- **Key Topics Covered:**
+  - Visual graph formalism (`GraphSchema` AST) and 9-node orthogonal palette design
+  - Preflight logical audit (`Maturity Score`) and AOT Jinja2 compilation to standalone `aiogram 3.x` with 64-byte safe `NavigationCallback` factories
+  - Embedded `llama.cpp` inference targeting quantized `Gemma-4-E4B` with adaptive CUDA, Vulkan, Metal, and AVX2 CPU acceleration + local RAG ingestion
+  - Offline DOM-sanitized Telegram simulator, live polling verification, failure modes, and applicability boundaries
+
+```bibtex
+@techreport{marrei2026botstudio,
+  author       = {Marrei, Markus},
+  title        = {{Bot Studio IDE: A Deterministic Ahead-of-Time Compiler and Offline Visual Architecture for Asynchronous Telegram Bots (aiogram 3.x) with Hardware-Adaptive Local AI}},
+  year         = {2026},
+  month        = dec,
+  institution  = {Zenodo},
+  version      = {1.0.0},
+  doi          = {10.5281/zenodo.25076006},
+  url          = {https://doi.org/10.5281/zenodo.25076006}
+}
+```
 
 ---
 
